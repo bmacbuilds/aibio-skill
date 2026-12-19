@@ -1,7 +1,7 @@
 name: Release
 
-# A version tag (v1.1.0) builds ai-bio.zip from this exact code and publishes it as that version's release.
-# It builds and attaches one file, from this repository, and sends nothing anywhere else.
+# A version tag (v1.1.1) builds ai-bio.zip from this exact code and publishes it as that version's release, with
+# the same ZIP under its version's name and AI-Bio-instructions.md. It sends nothing anywhere else.
 on:
   push:
     tags: ['v*']
@@ -21,7 +21,11 @@ jobs:
           test "v$version" = "$GITHUB_REF_NAME" || { echo "tag $GITHUB_REF_NAME but plugin.json says $version"; exit 1; }
 
       - name: Build ai-bio.zip from this tag
-        run: python3 build.py dist
+        run: |
+          python3 build.py dist
+          git diff --exit-code AI-Bio-instructions.md || { echo "AI-Bio-instructions.md is not the build of this tag"; exit 1; }
+          cp dist/ai-bio.zip "dist/ai-bio-${GITHUB_REF_NAME#v}.zip"
+          cp AI-Bio-instructions.md dist/
 
       - name: Publish the release
         env:
@@ -30,5 +34,5 @@ jobs:
           git fetch --force --tags origin
           git tag -l --format='%(contents)' "$GITHUB_REF_NAME" > notes.md
           [ -s notes.md ] || echo "AI Bio ${GITHUB_REF_NAME#v}" > notes.md
-          gh release create "$GITHUB_REF_NAME" dist/ai-bio.zip --title "AI Bio ${GITHUB_REF_NAME#v}" \
+          gh release create "$GITHUB_REF_NAME" dist/ai-bio.zip "dist/ai-bio-${GITHUB_REF_NAME#v}.zip" dist/AI-Bio-instructions.md --title "AI Bio ${GITHUB_REF_NAME#v}" \
             --notes-file notes.md --verify-tag --latest

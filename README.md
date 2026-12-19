@@ -20,7 +20,7 @@ It works for a person or a company.
 
 ## Add it
 
-**Claude (web, desktop and phone):** in Customize, Plugins, choose Add marketplace and enter `bmacbuilds/aibio-skill`, turn on Sync automatically, then add **AI Bio**.
+**Claude (web, desktop and phone):** in Customize, Plugins, choose Add marketplace and enter `bmacbuilds/aibio-skill`, turn on Sync automatically, then add **AI Bio**. Or download [ai-bio.zip](https://github.com/bmacbuilds/aibio-skill/releases/latest/download/ai-bio.zip) and upload it in Customize, Skills.
 
 **Claude Code:**
 
