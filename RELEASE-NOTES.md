@@ -1,3 +1,13 @@
+# AI Bio 1.2.0
+
+- **Ask in your own words, say yes, and it's done:** “Add my new podcast to my AI Bio and feature it.” Your AI opens
+  your live page at aibio.site, makes that one change and keeps everything else.
+- **It sends the update for you, on your yes:** with Gmail or Outlook connected, your AI sends the page to
+  publish@aibio.site from your address.
+- **Set it up once in ChatGPT, Gemini or Perplexity:** a short version of the skill fits a GPT, a Gem or a Space, with
+  the full skill as its file.
+- **A bio that fits AI Bio:** 300 characters at most, the most an AI Bio's bio holds.
+
 # AI Bio 1.1.1
 
 - **Download it in one click:** the README links ai-bio.zip, for Claude's Customize, Skills, Upload.

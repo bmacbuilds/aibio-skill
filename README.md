@@ -29,13 +29,22 @@ It works for a person or a company.
 /plugin install aibio@aibio-skill
 ```
 
-**ChatGPT, Gemini and other AI apps:** open [AI-Bio-instructions.md](AI-Bio-instructions.md), paste it into a chat (or attach it) and say “Use this to write my AI Bio now.”
+**ChatGPT, Gemini, Perplexity and other AI apps:** for one chat, open [AI-Bio-instructions.md](AI-Bio-instructions.md), paste it into the chat (or attach it) and say “Use this to write my AI Bio now.” To keep it, set it up once:
+
+- **ChatGPT, as a GPT:** in GPTs, Create, Configure. Name it AI Bio, paste [AI-Bio-app-instructions.md](AI-Bio-app-instructions.md) into Instructions, upload [AI-Bio-instructions.md](AI-Bio-instructions.md) under Knowledge, turn on Web search, and add the starters “Write my AI Bio”, “Update my AI Bio”, “Suggest pages” and “Spread it”.
+- **Gemini, as a Gem:** in Gems, New Gem. Name it AI Bio, paste [AI-Bio-app-instructions.md](AI-Bio-app-instructions.md) into Instructions and add [AI-Bio-instructions.md](AI-Bio-instructions.md) under Knowledge.
+- **Perplexity, as a Space:** create a Space named AI Bio, paste [AI-Bio-app-instructions.md](AI-Bio-app-instructions.md) into its instructions and add [AI-Bio-instructions.md](AI-Bio-instructions.md) to its files.
+- **Where your AI app takes skills** (ChatGPT’s business plans, Perplexity Computer, Gemini as it rolls out), upload [ai-bio.zip](https://github.com/bmacbuilds/aibio-skill/releases/latest/download/ai-bio.zip).
+
+Then say “Write my AI Bio”.
 
 ## How your updates reach AI Bio
 
-- **With your AI Bio connected to your AI app**, it proposes each page for your approval in AI Bio.
-- **With a free AI Bio**, it gives you the whole page to send from your email address to publish@aibio.site. Only that address can change your page.
-- **Otherwise**, it gives you the bio and each page to add in AI Bio yourself.
+Ask in your own words (“Add my new podcast to my AI Bio and feature it”) and say yes to the change:
+
+- **By email**, your AI opens your live page at aibio.site, makes the change and keeps everything else. With Gmail or Outlook connected, it sends the page to publish@aibio.site from your address on your yes; otherwise you send it. Only the address that owns your AI Bio can change your page, and AI Bio emails you when it is live.
+- **With a paid AI Bio or an Ownbox**, it proposes each page for your approval in AI Bio.
+- **With your AI Bio connected to your AI app**, when that opens, it updates and publishes your bio on your yes.
 
 It never publishes or sends anything on its own, and it keeps private things private: no health, family, finances, private conversations, unannounced work or confidential clients.
 

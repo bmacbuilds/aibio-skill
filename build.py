@@ -7,6 +7,9 @@ AI-Bio-instructions.md   the skill as one Markdown file, for ChatGPT, Gemini and
                          activation line, SKILL.md without its front matter, then pages.md in place of the file it names.
 OUT/ai-bio.zip           the skill folder, for Claude's Customize, Skills, Upload (a release asset, never committed).
 Run it after any change to the skill, and commit AI-Bio-instructions.md. No dependencies.
+
+It also checks AI-Bio-app-instructions.md, written by hand: the short form for a ChatGPT GPT, a Gemini Gem or a Perplexity
+Space, whose instructions box holds 8,000 characters at most (a GPT's), with AI-Bio-instructions.md attached as its file.
 """
 import sys
 import zipfile
@@ -17,6 +20,9 @@ SKILL = HERE / "skills" / "ai-bio"
 ACTIVATE = "Use these AI Bio instructions now. Start with the suggested bio.\n\n"
 POINTER = "read `pages.md` in this skill"
 INSTEAD = "read “AI Bio pages”, at the end of these instructions"
+APP = HERE / "AI-Bio-app-instructions.md"
+APP_MOST = 8000          # characters: a ChatGPT GPT's instructions box
+APP_MUST = ("AI-Bio-instructions.md", "publish@aibio.site", "300 characters", "get_my_ai_bio", "Suggested bio")
 
 
 def instructions() -> str:
@@ -27,7 +33,7 @@ def instructions() -> str:
     body = parts[2].lstrip("\n")
     if body.count(POINTER) != 1:
         raise SystemExit(f"SKILL.md must name pages.md exactly once, as “{POINTER}”")
-    body = body.replace(POINTER, INSTEAD)
+    body = body.replace(POINTER, INSTEAD).replace("`pages.md`", "“AI Bio pages”")
     return ACTIVATE + body.rstrip("\n") + "\n\n" + (SKILL / "pages.md").read_text()
 
 
@@ -40,7 +46,17 @@ def zip_to(out: Path) -> Path:
     return path
 
 
+def check_app() -> None:
+    text = APP.read_text()
+    if len(text) > APP_MOST:
+        raise SystemExit(f"{APP.name} is {len(text)} characters; a GPT's instructions hold {APP_MOST}")
+    missing = [m for m in APP_MUST if m not in text]
+    if missing:
+        raise SystemExit(f"{APP.name} must name: {', '.join(missing)}")
+
+
 if __name__ == "__main__":
+    check_app()
     (HERE / "AI-Bio-instructions.md").write_text(instructions())
     print("wrote", HERE / "AI-Bio-instructions.md")
     if len(sys.argv) > 1:
