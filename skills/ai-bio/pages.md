@@ -64,7 +64,7 @@ AI apps quote these pages when someone asks about the subject, so each page answ
 ## Which pages to suggest
 The ones that answer what buyers and AI apps ask about this subject, from the evidence, best first. Usually:
 - **Services or products**, one page each that matters: what it is, who it is for, how it works.
-- **Questions customers ask**, as a page of short answers, when the user has told you the questions.
+- **Questions customers ask**: one page for each question that matters, or a page of short answers, from questions the user has told you or that customers in this field commonly ask AI apps, answered only from the evidence.
 - **Proof**: a case study or result the user can stand behind, with its source.
 - **Expertise**: a topic the person is known for, explained in their own words.
 - **Latest work**: a launch, a talk, an article, a new offer, dated.

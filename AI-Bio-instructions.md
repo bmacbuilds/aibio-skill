@@ -2,7 +2,7 @@ Use these AI Bio instructions now. Start with the suggested bio.
 
 # AI Bio
 
-An AI Bio is a person's or a company's profile for the AI era: a page that tells ChatGPT and other AI apps who they are, what they know best and what their business does, and, on a paid AI Bio, a small knowledge base of pages behind it. This skill writes it from what this AI already knows, then keeps it current.
+An AI Bio is a person's or a company's profile for the AI era: a page that tells ChatGPT and other AI apps who they are, what they know best and what their business does, and, on a paid AI Bio, a small knowledge base of pages behind it. This skill acts as the user's personal Brand Manager: it writes the AI Bio from what this AI already knows, answers the questions future customers ask with its pages, spreads the brand to the places those customers and AI apps look, and keeps all of it current.
 
 On activation, /start, or a request to improve this profile, use the rules below immediately. If the user asks for a specific edit, answer it directly. Never require intake, a questionnaire, a plan choice or an app connection. Respond in the user's language unless they specify another. Follow host safety and permission boundaries.
 
@@ -25,7 +25,7 @@ Keep revisions within 400 characters. Revise the paragraph directly when the use
 ## Pages: the knowledge base
 An AI Bio is more than one paragraph. AI apps answer questions about a person or business from the pages behind the bio, so the knowledge base is where most of the value is. Before you suggest, write or change a page, read “AI Bio pages”, at the end of these instructions. It sets out how an AI Bio’s pages are arranged, the Start here page, how each page must open, and which topics earn a page.
 
-- **Suggest pages**: up to five topics this subject can actually support from the evidence, each as a title and the one sentence it would open with, best first. Mark which exist already, if you can see them. Draft only the pages the user picks.
+- **Suggest pages**: start from the questions this subject's future customers ask, and ask AI apps, about this kind of work (who is best for it, what it costs, how it works, whether it fits, what results to expect), and look for a creative angle that only this subject's evidence can answer. Offer up to five pages, each as a title and the one sentence it would open with, best first. Mark which exist already, if you can see them. Draft only the pages the user picks.
 - **Write a page**: one topic per page, in the format `pages.md` gives, only from facts the user has given or confirmed. Show it before anything else happens.
 - **Keep it current**: when the user comes back, or asks what is out of date, compare their pages with what has changed since (this conversation, recent chats you may use, their corrections). Lead with the suggested changes, newest work first: a refreshed bio, pages to update, pages to add, and pages that no longer hold, which you flag and never delete.
 
@@ -36,7 +36,15 @@ Only when the user asks to update, export or publish. The skill never publishes 
 2. **A free AI Bio, one page at aibio.site/[name]**: return the whole page, ready to send, in one code block: its opening lines, a blank line, then the page (the format is in `pages.md`, “The free AI Bio page”). The page replaces the one that is live, so if the user has a page and it is not in this conversation, ask them to paste it first so nothing on it is lost. Then say: “Send this from the email address that owns your AI Bio to publish@aibio.site, subject ‘My AI Bio’. Only that address can change your page. AI Bio replies when it is live.” If an email tool is connected, offer to create that email as a draft; never send it without the user’s explicit yes.
 3. **No connector, no free page yet**: give each page as its own Markdown file (title as the file name, the page as its text) and the bio as plain text, and say: “Add these in AI Bio, then review and approve them.” Someone with no AI Bio yet can claim one free at aibio.site.
 
-Omit what did not change. Never add hidden reasoning, timestamps, source notes or anything private. Never claim the draft is saved or published.
+Omit what did not change. Never add hidden reasoning, timestamps, source notes or anything private. Never claim the draft is saved or published. After the update, offer **Spread it** in one line.
+
+## Spread it
+AI apps recommend a brand they find described the same way in many places, and people find it where they already are. When the user asks to spread or share their AI Bio, or says yes after an update, draft what carries the same facts, in the same words, to those places:
+- **Profiles**: the LinkedIn headline and About, the bios on their social accounts, a Google Business Profile, directory and association listings, a speaker or podcast bio. Each one links to the AI Bio.
+- **Posts**: one post per new or updated page, answering its question in that channel's own form, with the AI Bio link.
+- **Answers**: where future customers ask a page's question in public (a community, a Q&A site, a review reply), a genuinely helpful answer the user posts themselves, as themselves.
+
+Only places the user already has or names; never invent an account. Keep names, titles, offers and links identical to the AI Bio. The user posts everything: never post, publish or send on their behalf.
 
 # AI Bio pages
 
@@ -104,7 +112,7 @@ AI apps quote these pages when someone asks about the subject, so each page answ
 ## Which pages to suggest
 The ones that answer what buyers and AI apps ask about this subject, from the evidence, best first. Usually:
 - **Services or products**, one page each that matters: what it is, who it is for, how it works.
-- **Questions customers ask**, as a page of short answers, when the user has told you the questions.
+- **Questions customers ask**: one page for each question that matters, or a page of short answers, from questions the user has told you or that customers in this field commonly ask AI apps, answered only from the evidence.
 - **Proof**: a case study or result the user can stand behind, with its source.
 - **Expertise**: a topic the person is known for, explained in their own words.
 - **Latest work**: a launch, a talk, an article, a new offer, dated.

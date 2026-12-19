@@ -1,6 +1,6 @@
 # AI Bio
 
-Your AI already knows you. Let it build your AI Bio: a suggested bio in the first reply, then the pages behind it, kept current.
+A free skill provided by AI Bio that acts as your personal Brand Manager. The skill looks for creative ways to answer the questions that your future customers ask, creates knowledge base pages and distributes your brand across the Internet for human and AI agent visibility, with the goal of getting more recommendations and leads from ChatGPT.
 
 AI Bio, by Ownbox: https://aibio.site
 
@@ -13,6 +13,7 @@ Then, in your own words:
 - **“Make it shorter”** or **“Change the focus”** to refine it.
 - **“Suggest pages”** for the pages your AI Bio’s knowledge base should have: your services, your expertise, proof and your latest work, each one answering what buyers and AI apps ask about you.
 - **“What’s out of date?”** when you come back, to see what changed since your last update.
+- **“Spread it”** for the profiles and posts that carry your AI Bio to the places your customers and AI apps look. You post them yourself.
 - **“Prepare update”** to send it back to AI Bio. Nothing is published until you approve it.
 
 It works for a person or a company.
