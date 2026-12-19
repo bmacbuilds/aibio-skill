@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "aibio-skill",
+  "description": "AI Bio by Brian MacDonald",
+  "owner": {
+    "name": "Brian MacDonald",
+    "url": "https://github.com/bmacbuilds"
+  },
+  "plugins": [
+    {
+      "name": "aibio",
+      "description": "Your AI already knows you. Let it build your AI Bio: a suggested bio in the first reply, no questionnaire, then the pages of your AI Bio's knowledge base, kept current and sent back to AI Bio for your approval.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/bmacbuilds/aibio-skill"
+    }
+  ]
+}
