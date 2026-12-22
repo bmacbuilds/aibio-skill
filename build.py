@@ -5,11 +5,11 @@
 
 AI-Bio-instructions.md   the skill as one Markdown file, for ChatGPT, Gemini, Perplexity and any AI app without skills:
                          one opening line, then SKILL.md without its front matter. Pasted into a chat, or kept as a
-                         GPT's, a Gem's or a Space's instructions.
+                         project's, a Space's or a skill's instructions.
 OUT/ai-bio.zip           the skill folder, for Claude's Customize, Skills, Upload (a release asset, never committed).
 
-There is one text, so the two can't disagree. It must fit the smallest box it goes in: a ChatGPT GPT's instructions, 8,000
-characters. Run this after any change to the skill, and commit AI-Bio-instructions.md. No dependencies.
+There is one text, so the two can't disagree. It stays under 10,000 characters: smaller AI models lost track of the 23,000 it
+once was. Run this after any change to the skill, and commit AI-Bio-instructions.md. No dependencies.
 """
 import re
 import sys
@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent
 SKILL = HERE / "skills" / "aibio"
 FORM = HERE / "AI-Bio-instructions.md"
 ACTIVATE = "Follow these AI Bio instructions now. If I asked for nothing else, start with the suggested bio.\n\n"
-MOST = 8000              # characters: a ChatGPT GPT's instructions box
+MOST = 10000             # characters
 DESCRIPTION_MOST = 1024  # characters: the Agent Skills specification
 FIELDS = {"name", "description"}  # the only front matter Claude's Skills upload takes from us
 # What the skill must say: each is a way in, or the person's part in it.
@@ -46,7 +46,7 @@ def check(front: dict[str, str], form: str) -> list[str]:
     if len(front.get("description", "")) > DESCRIPTION_MOST or re.search(r"[<>]", front.get("description", "")):
         bad.append(f"the description holds at most {DESCRIPTION_MOST} characters, and no angle brackets")
     if len(form) > MOST:
-        bad.append(f"{FORM.name} is {len(form)} characters; a GPT's instructions hold {MOST}")
+        bad.append(f"{FORM.name} is {len(form)} characters, over the {MOST} it may be")
     bad += [f"the skill must say {m!r}" for m in MUST if m not in form]
     for f in (*sorted(SKILL.iterdir()), HERE / "README.md"):
         bad += [f"{f.relative_to(HERE)} must not say {n!r}" for n in NEVER if n in f.read_text()]
