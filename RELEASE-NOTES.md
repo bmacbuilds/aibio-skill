@@ -1,3 +1,11 @@
+# AI Bio 1.4.3
+
+- **A new price lands everywhere it is written.** Say “my tuning is $185 now” and your AI changes it in each place your page has it,
+  your FAQ included. Before, a price written in two places came back with “Those words are on your page more than once”.
+- **A quicker start in ChatGPT:** if it knows nothing about you yet, it asks one line (who you are, what you sell, your price)
+  and shows no list of commands.
+- **Names are first come, first served,** and it now says so when you have no AI Bio yet.
+
 # AI Bio 1.4.2
 
 - **Your first AI Bio is up to five documents,** which is what a page holds. Nothing you have said publicly is dropped: your results,
