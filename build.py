@@ -19,7 +19,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SKILL = HERE / "skills" / "aibio"
 FORM = HERE / "AI-Bio-instructions.md"
-ACTIVATE = "Follow these AI Bio instructions now. If I asked for nothing else, start with the suggested bio.\n\n"
+ACTIVATE = "Follow these AI Bio instructions now. If I asked for nothing else, write my AI Bio.\n\n"
 MOST = 10000             # characters
 DESCRIPTION_MOST = 1024  # characters: the Agent Skills specification
 FIELDS = {"name", "description"}  # the only front matter Claude's Skills upload takes from us
