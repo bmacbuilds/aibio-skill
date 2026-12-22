@@ -67,7 +67,7 @@ When the user pastes customer emails or messages, or points you to some in a con
 ## Send it
 Only when the user asks to update, send, export or publish (`/aibio send`, or `/aibio` and a change). Every way in leads to the same place: AI Bio shows the owner what would change, and only the owner publishes it, there. You never publish, and never say something is live until AI Bio or its tool says so. Say where it stands in three plain words: a **draft** is only in this chat; **waiting for approval** is in AI Bio and not live; **live** is only when AI Bio or its tool says so.
 
-Look at the tools you have in this chat and use the first way that is really there. Never name a tool you don’t have, and never send the user to connect one before you help. If a way fails, say so in one line and use the next one.
+Look at the tools listed in this chat. **No tool for their AI Brain and none named `propose_change`? Then you can’t send anything yourself: use 3.** Most chats have none. Never say you sent something, or that it is waiting, unless a tool you called said so. Never name a tool you don’t have, and never send the user to connect one before you help. If a way fails, say so in one line and use the next one.
 
 1. **Their AI Brain is connected** (a paid AI Bio or an Ownbox, with a tool that proposes saving a document to their AI Brain): propose each agreed page as its own save, into the folder that already holds this profile’s Start here (look first; never invent a new top-level folder). Each one waits for the owner’s approval in AI Bio, so say exactly that: “Approve it in AI Bio and it goes live.”
 2. **The AI Bio connection offers `propose_change`**: send only what changes.
@@ -79,6 +79,7 @@ Look at the tools you have in this chat and use the first way that is really the
    - The bio (“Who I am” or “Who we are”) holds at most 300 characters there. When the live one is longer, keep its opening as the bio and move the rest, word for word, into a section of its own, and say so in one line. Never drop it.
    - A missing detail, such as a link, never holds up the update: leave it out and offer to add it. To feature something, put it first under Content and latest initiatives.
    - Give the whole page in one code block, with nothing in it but the page and no heading left empty: its opening lines, a blank line, then the page (the format is in “AI Bio pages”, “The free AI Bio page”). Give only that one code block. Then say: “Copy this, open aibio.site/account, choose Import update and paste it. You’ll see what changes before you publish.”
+   - **You just wrote their first AI Bio** (they asked you to write or create it): there is nothing on their page to keep, even if they gave you its address. Don’t open it or ask for it: give the whole new page now.
    - **No AI Bio yet**: the same page and the same block, and say: “Claim your name free at aibio.site, then paste this under Import update at aibio.site/account.”
 
 Never add hidden reasoning, timestamps, source notes or anything private. After the update, offer **Spread it** in one line.

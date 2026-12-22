@@ -1,3 +1,9 @@
+# AI Bio 1.3.4
+
+- **Your first AI Bio, straight through:** when your AI has just written it, it gives you the whole page to paste. It no
+  longer asks you to fetch your empty page first.
+- **It never says "sent" when it wasn't:** in a chat that can't send, your AI says so by giving you the page to paste.
+
 # AI Bio 1.3.3
 
 - **A whole AI Bio in the first reply:** not one short paragraph, but your bio and up to eight full documents: what you know
