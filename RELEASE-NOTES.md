@@ -3,7 +3,7 @@
 Rewritten from the ground up.
 
 - **It keeps itself current:** `/aibio update` finds what is new about you and sends only that. After your first AI Bio, your
-  AI offers to do it every month. When nothing is new, it sends nothing.
+  AI offers to look every month. It shows you what is new and asks before it sends.
 - **One change, sent for your approval:** your AI makes only the change you asked for, sends it the best way your chat has,
   and you publish it. The skill never does.
 - **No more pasting your whole page:** where your AI app isn't connected to your AI Bio, you copy one small block with

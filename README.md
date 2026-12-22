@@ -14,7 +14,7 @@ The word after it picks the job, or just say it in your own words:
 |---|---|
 | `/aibio` | Writes your whole AI Bio, or finds what is new if you have one. |
 | `/aibio feature my podcast` | Makes any change you name and sends it for your approval. |
-| `/aibio update` | Finds what is new about you and sends only that. Your AI can run it every month if you say yes. |
+| `/aibio update` | Finds what is new about you, shows you, and sends only that when you say so. Your AI can look every month if you say yes. |
 | `/aibio pages` | Suggests and writes the sections that answer what your customers ask. |
 | `/aibio check` | Says what this AI knows about you, compares it with your AI Bio, and offers the fix. |
 | `/aibio testimonials` | Drafts the email that asks a past client for a quote, then adds the quotes you confirm. |

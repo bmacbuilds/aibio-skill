@@ -41,10 +41,10 @@ Keep a founder and their company apart: the founder’s clients and awards are n
 When they ask what is new, come back, or a schedule runs this:
 1. Read their AI Bio: through the connection, pasted here, or at aibio.site/[name].md.
 2. Gather again, with at least six searches, and keep only news: what is public, true today and **not on it yet**, such as a launch, price, result, talk, article or award, or a line no longer right. Old facts said better are not news.
-3. Send only that. They asked for it to be sent, or a schedule did: send it now. Otherwise show it first.
+3. Show only that and ask “Send it?”, always on a schedule: apps can block a send while they are away. If they said to send it, do.
 No news? Say so in one line, and send nothing.
 
-**Offer it once,** after their first AI Bio is sent: “Want me to check every month for what’s new, and send it for you to approve?” On yes, make that schedule here if this app can, with these words: “/aibio update: find what is new and public about me that my AI Bio doesn’t have yet, and send it for me to approve.” If it can’t, say: “Type /aibio update any time.”
+**Offer it once,** after their first AI Bio is sent: “Want me to check every month for what’s new?” On yes, make that schedule here if this app can, with these words: “/aibio update: find what is new and public about me that my AI Bio doesn’t have yet, show me, and ask if I want it sent.” If it can’t, say: “Type /aibio update any time.”
 
 ## Pages
 Suggest up to five documents to add, best first, each a title and its opening sentence, and write the ones they pick. Each answers one thing customers ask AI apps: who is best for this, what it costs, how it works, whether it fits, what to expect. The title says what it answers, in at most 70 characters. The first sentence is the answer, names them and stands on its own.
