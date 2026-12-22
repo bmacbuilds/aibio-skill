@@ -24,8 +24,8 @@ MOST = 8000              # characters: a ChatGPT GPT's instructions box
 DESCRIPTION_MOST = 1024  # characters: the Agent Skills specification
 FIELDS = {"name", "description"}  # the only front matter Claude's Skills upload takes from us
 # What the skill must say: each is a way in, or the person's part in it.
-MUST = ("propose_change", "get_my_ai_bio", "enabled_ops", "source_rev", "Import update", "https://aibio.site/account",
-        "at most 300 characters", "Only they publish")
+MUST = ("propose_change", "get_my_ai_bio", "enabled_ops", "source_rev", "https://aibio.site/account#import",
+        "ai_bio_change", "at most 300 characters", "Only they publish")
 # What no file here may tell anyone: updates don't go by email (Brian, 12-20), and the AI never saves or publishes.
 NEVER = ("publish@", "save_draft", "mcp.aibio.site")
 

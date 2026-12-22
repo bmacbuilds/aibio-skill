@@ -2,13 +2,21 @@
 
 Rewritten from the ground up.
 
-- **One change, sent for your approval:** every job ends the same way. Your AI makes only the change you asked for, picks
-  the best way in that your chat has, and you publish it. Your AI can't.
+- **One change, sent for your approval:** every job ends the same way. Your AI makes only the change you asked for, sends
+  it the best way your chat has, and you publish it. The skill never does.
+- **No more pasting your whole page:** where your AI app isn't connected to your AI Bio, you copy one small block with
+  just the change in it. Everything else on your page stays as it is.
 - **`/aibio` works on its own in Claude Code,** with nothing in front of it.
-- **One file for every AI app:** paste AI-Bio-instructions.md into ChatGPT, Gemini, Perplexity or any other app. It is half
-  the size it was, and fits a GPT, a Gem or a Space with nothing to attach.
+- **One file for every AI app:** paste AI-Bio-instructions.md into ChatGPT, Gemini, Perplexity or any other app. It is a
+  third of the size it was, and fits a GPT, a Gem or a Space with nothing to attach. If you set one up before, replace its
+  instructions and delete the attached file.
 - **The skill's folder is now `aibio`.** If you uploaded ai-bio.zip to Claude before, remove the old **ai-bio** skill
   after you add this one.
+
+# AI Bio 1.3.2
+
+- **Your whole page, or nothing:** an update is only ever built from aibio.site/your-name.md, the one copy with every word
+  and link on it. When your AI can't open that address, it asks you to paste it instead of working from the short view.
 
 # AI Bio 1.3.1
 
