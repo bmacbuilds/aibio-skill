@@ -1,43 +1,56 @@
 #!/usr/bin/env python3
-"""Builds AI Bio's two other forms from the skill itself, so all three always say the same thing.
+"""Builds AI Bio's other form from the skill, and checks both.
 
     python3 build.py [OUT]
 
-AI-Bio-instructions.md   the skill as one Markdown file, for ChatGPT, Gemini and any AI app without skills: the
-                         activation line, SKILL.md without its front matter, then pages.md in place of the file it names.
+AI-Bio-instructions.md   the skill as one Markdown file, for ChatGPT, Gemini, Perplexity and any AI app without skills:
+                         one opening line, then SKILL.md without its front matter. Pasted into a chat, or kept as a
+                         GPT's, a Gem's or a Space's instructions.
 OUT/ai-bio.zip           the skill folder, for Claude's Customize, Skills, Upload (a release asset, never committed).
-Run it after any change to the skill, and commit AI-Bio-instructions.md. No dependencies.
 
-It also checks AI-Bio-app-instructions.md, written by hand: the short form for a ChatGPT GPT, a Gemini Gem or a Perplexity
-Space, whose instructions box holds 8,000 characters at most (a GPT's), with AI-Bio-instructions.md attached as its file.
+There is one text, so the two can't disagree. It must fit the smallest box it goes in: a ChatGPT GPT's instructions, 8,000
+characters. Run this after any change to the skill, and commit AI-Bio-instructions.md. No dependencies.
 """
+import re
 import sys
 import zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SKILL = HERE / "skills" / "ai-bio"
-ACTIVATE = "Use these AI Bio instructions now. Start with the suggested bio.\n\n"
-POINTER = "read `pages.md` in this skill"
-INSTEAD = "read “AI Bio pages”, at the end of these instructions"
-APP = HERE / "AI-Bio-app-instructions.md"
-APP_MOST = 8000          # characters: a ChatGPT GPT's instructions box
-APP_MUST = ("AI-Bio-instructions.md", "aibio.site/account", "Import update", "propose_change",
-            "300 characters", "Suggested bio")
-# What no form of the skill may say: updates don't go by email (Brian, 12-20), and the AI never saves or publishes.
-NEVER = ("publish@", "save_draft", "mcp.aibio.site", "`publish`")
+SKILL = HERE / "skills" / "aibio"
+FORM = HERE / "AI-Bio-instructions.md"
+ACTIVATE = "Follow these AI Bio instructions now. If I asked for nothing else, start with the suggested bio.\n\n"
+MOST = 8000              # characters: a ChatGPT GPT's instructions box
+DESCRIPTION_MOST = 1024  # characters: the Agent Skills specification
+FIELDS = {"name", "description"}  # the only front matter Claude's Skills upload takes from us
+# What the skill must say: each is a way in, or the person's part in it.
+MUST = ("propose_change", "get_my_ai_bio", "enabled_ops", "source_rev", "Import update", "https://aibio.site/account",
+        "at most 300 characters", "Only they publish")
+# What no file here may tell anyone: updates don't go by email (Brian, 12-20), and the AI never saves or publishes.
+NEVER = ("publish@", "save_draft", "mcp.aibio.site")
 
 
-def instructions() -> str:
-    skill = (SKILL / "SKILL.md").read_text()
-    parts = skill.split("---\n", 2)
-    if len(parts) != 3 or parts[0]:
+def parts() -> tuple[dict[str, str], str]:
+    head = (SKILL / "SKILL.md").read_text().split("---\n", 2)
+    if len(head) != 3 or head[0]:
         raise SystemExit("SKILL.md must open with its front matter")
-    body = parts[2].lstrip("\n")
-    if body.count(POINTER) != 1:
-        raise SystemExit(f"SKILL.md must name pages.md exactly once, as “{POINTER}”")
-    body = body.replace(POINTER, INSTEAD).replace("`pages.md`", "“AI Bio pages”")
-    return ACTIVATE + body.rstrip("\n") + "\n\n" + (SKILL / "pages.md").read_text()
+    return dict(re.findall(r"^([a-z-]+): (.+)$", head[1], re.M)), head[2].strip() + "\n"
+
+
+def check(front: dict[str, str], form: str) -> list[str]:
+    bad = []
+    if set(front) != FIELDS:
+        bad.append(f"front matter must hold {sorted(FIELDS)}, not {sorted(front)}")
+    if front.get("name") != SKILL.name:
+        bad.append(f"the skill's name must be its folder's, {SKILL.name}")
+    if len(front.get("description", "")) > DESCRIPTION_MOST or re.search(r"[<>]", front.get("description", "")):
+        bad.append(f"the description holds at most {DESCRIPTION_MOST} characters, and no angle brackets")
+    if len(form) > MOST:
+        bad.append(f"{FORM.name} is {len(form)} characters; a GPT's instructions hold {MOST}")
+    bad += [f"the skill must say {m!r}" for m in MUST if m not in form]
+    for f in (*sorted(SKILL.iterdir()), HERE / "README.md"):
+        bad += [f"{f.relative_to(HERE)} must not say {n!r}" for n in NEVER if n in f.read_text()]
+    return bad
 
 
 def zip_to(out: Path) -> Path:
@@ -45,30 +58,16 @@ def zip_to(out: Path) -> Path:
     path = out / "ai-bio.zip"
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(SKILL.iterdir()):
-            z.write(f, f"ai-bio/{f.name}")
+            z.write(f, f"{SKILL.name}/{f.name}")
     return path
 
 
-def check_app() -> None:
-    text = APP.read_text()
-    if len(text) > APP_MOST:
-        raise SystemExit(f"{APP.name} is {len(text)} characters; a GPT's instructions hold {APP_MOST}")
-    missing = [m for m in APP_MUST if m not in text]
-    if missing:
-        raise SystemExit(f"{APP.name} must name: {', '.join(missing)}")
-
-
-def check_never() -> None:
-    for f in (SKILL / "SKILL.md", SKILL / "pages.md", APP, HERE / "README.md", *(HERE / "commands").glob("*.md")):
-        said = [n for n in NEVER if n in f.read_text()]
-        if said:
-            raise SystemExit(f"{f.relative_to(HERE)} must not say: {', '.join(said)}")
-
-
 if __name__ == "__main__":
-    check_app()
-    check_never()
-    (HERE / "AI-Bio-instructions.md").write_text(instructions())
-    print("wrote", HERE / "AI-Bio-instructions.md")
+    front, body = parts()
+    form = ACTIVATE + body
+    if bad := check(front, form):
+        raise SystemExit("\n".join(bad))
+    FORM.write_text(form)
+    print(f"wrote {FORM.name}, {len(form)} of {MOST} characters")
     if len(sys.argv) > 1:
         print("wrote", zip_to(Path(sys.argv[1])))

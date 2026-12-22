@@ -1,3 +1,15 @@
+# AI Bio 1.4.0
+
+Rewritten from the ground up.
+
+- **One change, sent for your approval:** every job ends the same way. Your AI makes only the change you asked for, picks
+  the best way in that your chat has, and you publish it. Your AI can't.
+- **`/aibio` works on its own in Claude Code,** with nothing in front of it.
+- **One file for every AI app:** paste AI-Bio-instructions.md into ChatGPT, Gemini, Perplexity or any other app. It is half
+  the size it was, and fits a GPT, a Gem or a Space with nothing to attach.
+- **The skill's folder is now `aibio`.** If you uploaded ai-bio.zip to Claude before, remove the old **ai-bio** skill
+  after you add this one.
+
 # AI Bio 1.3.1
 
 - **Paste your update in:** your AI gives you your whole page in one block. Open aibio.site/account, choose Import

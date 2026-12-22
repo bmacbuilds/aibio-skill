@@ -1,8 +1,7 @@
 name: Release
 
 # When a push to main carries a new version (.claude-plugin/plugin.json), GitHub tags it v<version> and publishes its
-# release, built from that exact commit: ai-bio.zip, ai-bio-<version>.zip, AI-Bio-instructions.md and
-# AI-Bio-app-instructions.md, with that
+# release, built from that exact commit: ai-bio.zip, ai-bio-<version>.zip and AI-Bio-instructions.md, with that
 # version's notes from RELEASE-NOTES.md. A version that already has its release is left alone.
 # It builds and attaches files from this repository and sends nothing anywhere else.
 on:
@@ -40,7 +39,7 @@ jobs:
           python3 build.py dist
           git diff --exit-code AI-Bio-instructions.md || { echo "AI-Bio-instructions.md is not the build of this commit"; exit 1; }
           cp dist/ai-bio.zip "dist/ai-bio-$V.zip"
-          cp AI-Bio-instructions.md AI-Bio-app-instructions.md dist/
+          cp AI-Bio-instructions.md dist/
           awk -v h="# AI Bio $V" '$0 == h {on = 1; next} on && /^# / {exit} on' RELEASE-NOTES.md | sed '/./,$!d' > notes.md
           [ -s notes.md ] || { echo "RELEASE-NOTES.md has no section \"# AI Bio $V\""; exit 1; }
           printf '\nClaim your AI Bio at https://aibio.site\n' >> notes.md
@@ -50,5 +49,5 @@ jobs:
         env:
           V: ${{ steps.v.outputs.version }}
         run: |
-          gh release create "v$V" dist/ai-bio.zip "dist/ai-bio-$V.zip" dist/AI-Bio-instructions.md dist/AI-Bio-app-instructions.md \
+          gh release create "v$V" dist/ai-bio.zip "dist/ai-bio-$V.zip" dist/AI-Bio-instructions.md \
             --target "$GITHUB_SHA" --title "AI Bio $V" --notes-file notes.md --latest
