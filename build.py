@@ -11,6 +11,7 @@ OUT/ai-bio.zip           the skill folder, for Claude's Customize, Skills, Uploa
 There is one text, so the two can't disagree. It stays under 10,000 characters: smaller AI models lost track of the 23,000 it
 once was. Run this after any change to the skill, and commit AI-Bio-instructions.md. No dependencies.
 """
+import json
 import re
 import sys
 import zipfile
@@ -48,7 +49,12 @@ def check(front: dict[str, str], form: str) -> list[str]:
     if len(form) > MOST:
         bad.append(f"{FORM.name} is {len(form)} characters, over the {MOST} it may be")
     bad += [f"the skill must say {m!r}" for m in MUST if m not in form]
-    for f in (*sorted(SKILL.iterdir()), HERE / "README.md"):
+    # An AI app sent to this repository's address reads the README first: its link must open this version's instructions.
+    version = json.loads((HERE / ".claude-plugin" / "plugin.json").read_text())["version"]
+    links = re.findall(r"aibio-skill/([^/\s]+)/AI-Bio-instructions\.md", (HERE / "README.md").read_text())
+    if links != [f"v{version}"]:
+        bad.append(f"README.md must link v{version}/AI-Bio-instructions.md once, not {links}")
+    for f in (*sorted(SKILL.iterdir()), HERE / "README.md", HERE / "MORE.md"):
         bad += [f"{f.relative_to(HERE)} must not say {n!r}" for n in NEVER if n in f.read_text()]
     return bad
 
