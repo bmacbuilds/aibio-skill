@@ -5,4 +5,4 @@ argument-hint: "[pages | spread | check | send | testimonials | faq | the change
 
 Use the AI Bio skill (ai-bio) now, as its `/aibio` section says, for: $ARGUMENTS
 
-With nothing after `/aibio`, give the skill’s First reply: the suggested bio, or the suggested update when the user’s AI Bio is here.
+With nothing after `/aibio`, give the skill’s first AI Bio: the bio and every document, after searching what you know, or the suggested update when the user’s AI Bio is here.

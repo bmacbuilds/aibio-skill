@@ -17,7 +17,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SKILL = HERE / "skills" / "ai-bio"
-ACTIVATE = "Use these AI Bio instructions now. Start with the suggested bio.\n\n"
+ACTIVATE = "Use these AI Bio instructions now. Start with the first AI Bio.\n\n"
 POINTER = "read `pages.md` in this skill"
 INSTEAD = "read “AI Bio pages”, at the end of these instructions"
 APP = HERE / "AI-Bio-app-instructions.md"

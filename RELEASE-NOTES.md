@@ -1,3 +1,11 @@
+# AI Bio 1.3.3
+
+- **A whole AI Bio in the first reply:** not one short paragraph, but your bio and up to eight full documents: what you know
+  best, your services and prices, your story, your results, your talks and articles, the questions people ask. Your AI
+  searches your past chats and memories first, and reads your website where it can.
+- **Your private life stays out of it:** health, family, money, legal matters, plans you haven't announced and your clients'
+  names are left out, wherever your AI knows them from.
+
 # AI Bio 1.3.2
 
 - **Your whole page, or nothing:** an update is only ever built from aibio.site/your-name.md, the one copy with every word

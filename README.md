@@ -6,13 +6,13 @@ AI Bio, by Ownbox: https://aibio.site
 
 ## What it does
 
-Type `/aibio`, or ask for your AI Bio in any app, and the first reply is a suggested bio, written from what your AI already knows about your work: this conversation, your memories and the past chats it may use. No interview and no questionnaire.
+Type `/aibio`, or ask for your AI Bio in any app, and the first reply is your whole AI Bio: the bio and up to eight full documents, written from what your AI already knows about your work: your memories, your past chats and your website. No interview and no questionnaire.
 
 One command does the rest. Type the word after `/aibio`, or say it in your own words. In Claude Code the command’s full name is `/aibio:aibio` (Claude Code puts the plugin’s name first; start typing `/aibio` and pick it), so there it is `/aibio:aibio check`, and so on.
 
 | Type | What it does |
 |---|---|
-| `/aibio` | Writes your bio. Anything after it is the change you want: `/aibio feature my podcast`. |
+| `/aibio` | Writes your whole AI Bio. Anything after it is the change you want: `/aibio feature my podcast`. |
 | `/aibio pages` | Suggests and writes the pages that answer the questions your customers ask. |
 | `/aibio spread` | Drafts the profiles and posts that carry your AI Bio to where your customers and AI apps look. You post them yourself. |
 | `/aibio check` | Says what this AI knows about you, compares it with your AI Bio, and offers the fix. |
