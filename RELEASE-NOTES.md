@@ -1,3 +1,12 @@
+# AI Bio 1.3.1
+
+- **Paste your update in:** your AI gives you your whole page in one block. Open aibio.site/account, choose Import
+  update and paste it: you see what changes, then publish it yourself. Updates no longer go by email.
+- **Nothing gets lost:** every line and section you did not ask to change stays word for word, and a bio longer than
+  the 300 characters AI Bio holds keeps the rest in a section of its own.
+- **Ready for the AI Bio connection:** when it can take a proposed change, your AI sends only what changed and gives
+  you the link to review it.
+
 # AI Bio 1.3.0
 
 - **One command, `/aibio`:** the word after it picks the job: pages, spread, check, send, testimonials or faq. Anything

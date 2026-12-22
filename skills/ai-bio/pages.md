@@ -3,7 +3,7 @@
 How an AI Bio’s pages are arranged and written. Read this before you suggest, write or change a page.
 
 ## Two sizes of AI Bio
-- **A free AI Bio** is one page at aibio.site/[name]. It is sent by email and replaced whole on each update (“The free AI Bio page”, below).
+- **A free AI Bio** is one page at aibio.site/[name]. An update is the whole page, pasted into Import update at aibio.site/account (“The free AI Bio page”, below).
 - **A paid AI Bio is a small knowledge base**, and so is an Ownbox. Its pages live in the owner’s AI Brain, in the **Public** folder, one folder per profile (for example `Public/Jane Doe/`). Every page the owner approves is served to AI apps: each at its own address, and together in an index AI apps read (llms.txt), a list of the questions the pages answer, and an FAQ. The folder’s **Start here** page says who the profile is about, and the profile page people see is drawn from it.
 
 Through a connector, look at what the folder already holds before you suggest anything. Write into that folder; never create a second Start here or a new top-level folder.
@@ -80,7 +80,7 @@ The bio and the pages go stale as the work moves on. When you review them:
 - Date what is dated (“In December 2026, …”), so a reader can tell how fresh it is.
 
 ## The free AI Bio page
-One email is one whole page. It opens with a few lines, each `Key: value`, then a blank line, then the page in plain Markdown.
+One update is one whole page. It opens with a few lines, each `Key: value`, then a blank line, then the page in plain Markdown.
 
 ```
 Type: Person
@@ -109,7 +109,8 @@ The bio paragraph.
 ```
 
 - **Type** is Person or Company. A person gives their full name, first and last, and their **Business**. A company puts its own name on **Name**, leaves out Business and Role, and its first heading is `## Who we are`.
-- Website, Business website, URL, Role and City are optional; leave out any line you do not know. URL is the name the page lives at (aibio.site/janedoe) and only matters the first time.
-- Field limits: Name 80 characters, Business 120, Website and Business website 200, URL 120, Role 80, City 80. The page after the opening lines is at most 20,000 characters.
-- Use the five sections, and leave out a section with nothing true in it. Add `## What clients say` for quotes clients confirmed and `## FAQ` for the questions customers ask, when there are any. An update keeps every section the live page already has. Under Links, list each official profile as a link.
-- It is sent from the owner’s email address to publish@aibio.site. Only that address can change the page. Ten updates a day at most.
+- A person’s Name and Business, and a company’s Name, are the lines AI Bio must have; ask for one you don’t know. Website, Business website, URL, Role and City are optional; leave out any line you do not know. URL is the name the page lives at (aibio.site/janedoe).
+- Three more lines may be on the live page; keep them as they are: **Sentence**, the one line under the name; **Category**, a company’s kind of business (never on a person’s page); **Button**, the page’s one button, written `Label | https://address`.
+- Limits: Name 80 characters, Business 120, Website and Business website 200, URL 120, Role 80, City 80, Sentence 140, Category 60, a button’s label 40. The first section, `## Who I am` or `## Who we are`, is the bio: at most 300 characters. At most 20 more sections, each heading at most 70 characters. The page after the opening lines is at most 20,000 characters.
+- On a new page use the five sections, and leave out a section with nothing true in it, heading and all: AI Bio refuses a page with an empty section. On a live page keep the sections it has. Add `## What clients say` for quotes clients confirmed and `## FAQ` for the questions customers ask, when there are any. An update keeps every section the live page already has. Under Links, list each official profile as a link.
+- It is pasted into Import update at aibio.site/account, where the owner sees what changes and publishes it. AI Bio takes it as the whole page: an opening line or a section left out is taken off the page.

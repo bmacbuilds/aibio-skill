@@ -18,7 +18,7 @@ One command does the rest. Type the word after `/aibio`, or say it in your own w
 | `/aibio check` | Says what this AI knows about you, compares it with your AI Bio, and offers the fix. |
 | `/aibio testimonials` | Drafts the email that asks a past client for a quote, then adds the quotes you confirm. |
 | `/aibio faq` | Turns the questions in your customers’ emails into your FAQ. |
-| `/aibio send` | Sends your update to AI Bio. Nothing is published until you say yes. |
+| `/aibio send` | Gets your update to AI Bio, where you review it and publish it yourself. |
 
 It works for a person or a company.
 
@@ -48,10 +48,11 @@ Then type `/aibio`, or say “Write my AI Bio”.
 
 Ask in your own words (“Add my new podcast to my AI Bio and feature it”) and say yes to the change:
 
-- **By email**, your AI reads your live page at aibio.site, makes the change and keeps everything else. With Gmail or Outlook connected, it sends the page to publish@aibio.site from your address on your yes; otherwise you send it. Only the address that owns your AI Bio can change your page, and AI Bio emails you when it is live.
+- **Paste it in:** your AI reads your live page at aibio.site, makes the change, keeps everything else and gives you the whole page in one block. Copy it, open [aibio.site/account](https://aibio.site/account), choose **Import update** and paste it.
 - **With a paid AI Bio or an Ownbox**, it proposes each page for your approval in AI Bio.
-- **With your AI Bio connected to your AI app**, when that opens, it updates and publishes your bio on your yes.
 
-It never publishes or sends anything on its own, and it keeps private things private: no health, family, finances, private conversations, unannounced work or confidential clients.
+Either way, AI Bio shows you what changes, and you publish it.
+
+It never publishes anything itself, and it keeps private things private: no health, family, finances, private conversations, unannounced work or confidential clients.
 
 No account is needed to use the skill. Claim your AI Bio free at https://aibio.site.

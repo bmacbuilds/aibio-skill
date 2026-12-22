@@ -22,7 +22,10 @@ POINTER = "read `pages.md` in this skill"
 INSTEAD = "read “AI Bio pages”, at the end of these instructions"
 APP = HERE / "AI-Bio-app-instructions.md"
 APP_MOST = 8000          # characters: a ChatGPT GPT's instructions box
-APP_MUST = ("AI-Bio-instructions.md", "publish@aibio.site", "300 characters", "get_my_ai_bio", "Suggested bio")
+APP_MUST = ("AI-Bio-instructions.md", "aibio.site/account", "Import update", "propose_change",
+            "300 characters", "Suggested bio")
+# What no form of the skill may say: updates don't go by email (Brian, 12-20), and the AI never saves or publishes.
+NEVER = ("publish@", "save_draft", "mcp.aibio.site", "`publish`")
 
 
 def instructions() -> str:
@@ -55,8 +58,16 @@ def check_app() -> None:
         raise SystemExit(f"{APP.name} must name: {', '.join(missing)}")
 
 
+def check_never() -> None:
+    for f in (SKILL / "SKILL.md", SKILL / "pages.md", APP, HERE / "README.md", *(HERE / "commands").glob("*.md")):
+        said = [n for n in NEVER if n in f.read_text()]
+        if said:
+            raise SystemExit(f"{f.relative_to(HERE)} must not say: {', '.join(said)}")
+
+
 if __name__ == "__main__":
     check_app()
+    check_never()
     (HERE / "AI-Bio-instructions.md").write_text(instructions())
     print("wrote", HERE / "AI-Bio-instructions.md")
     if len(sys.argv) > 1:
