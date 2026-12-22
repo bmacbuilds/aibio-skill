@@ -6,14 +6,15 @@ AI Bio, by Ownbox: https://aibio.site
 
 ## What it does
 
-Type `/aibio`, or ask for your AI Bio in any AI app. The first reply is a suggested bio, written from what your AI already knows about your work. No interview and no questionnaire.
+Type `/aibio`, or ask for your AI Bio in any AI app. The first reply is your whole AI Bio: the bio and up to eight full documents, written from what your AI already knows about your work: your memories, your past chats and your website. No interview and no questionnaire.
 
 The word after it picks the job, or just say it in your own words:
 
 | Type | What it does |
 |---|---|
-| `/aibio` | Writes your bio, or suggests what to update. |
+| `/aibio` | Writes your whole AI Bio, or finds what is new if you have one. |
 | `/aibio feature my podcast` | Makes any change you name and sends it for your approval. |
+| `/aibio update` | Finds what is new about you and sends only that. Your AI can run it every month if you say yes. |
 | `/aibio pages` | Suggests and writes the sections that answer what your customers ask. |
 | `/aibio check` | Says what this AI knows about you, compares it with your AI Bio, and offers the fix. |
 | `/aibio testimonials` | Drafts the email that asks a past client for a quote, then adds the quotes you confirm. |
@@ -36,10 +37,9 @@ It works for a person or a company.
 
 **ChatGPT, Gemini, Perplexity and any other AI app:** copy [AI-Bio-instructions.md](AI-Bio-instructions.md) and paste it into a chat. To keep it, paste that same file once into:
 
-- **ChatGPT:** the Instructions of a new GPT, with Web search on.
-- **Gemini:** the Instructions of a new Gem.
+- **ChatGPT:** the instructions of a new project.
 - **Perplexity:** the instructions of a new Space.
-- **An AI app that takes skills:** upload [ai-bio.zip](https://github.com/bmacbuilds/aibio-skill/releases/latest/download/ai-bio.zip).
+- **An AI app that takes skills** (Gemini’s Skills, ChatGPT’s business plans): the same text, or [ai-bio.zip](https://github.com/bmacbuilds/aibio-skill/releases/latest/download/ai-bio.zip).
 
 Already set one up from an earlier version? Replace its instructions with this file, and delete the file attached to it.
 

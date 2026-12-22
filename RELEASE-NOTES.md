@@ -2,16 +2,32 @@
 
 Rewritten from the ground up.
 
-- **One change, sent for your approval:** every job ends the same way. Your AI makes only the change you asked for, sends
-  it the best way your chat has, and you publish it. The skill never does.
+- **It keeps itself current:** `/aibio update` finds what is new about you and sends only that. After your first AI Bio, your
+  AI offers to do it every month. When nothing is new, it sends nothing.
+- **One change, sent for your approval:** your AI makes only the change you asked for, sends it the best way your chat has,
+  and you publish it. The skill never does.
 - **No more pasting your whole page:** where your AI app isn't connected to your AI Bio, you copy one small block with
   just the change in it. Everything else on your page stays as it is.
 - **`/aibio` works on its own in Claude Code,** with nothing in front of it.
-- **One file for every AI app:** paste AI-Bio-instructions.md into ChatGPT, Gemini, Perplexity or any other app. It is a
-  third of the size it was, and fits a GPT, a Gem or a Space with nothing to attach. If you set one up before, replace its
-  instructions and delete the attached file.
+- **One file for every AI app:** paste AI-Bio-instructions.md into ChatGPT, Gemini, Perplexity or any other app. It is less
+  than half the size it was, with nothing to attach. If you set up an earlier version, replace its instructions and delete
+  the attached files.
 - **The skill's folder is now `aibio`.** If you uploaded ai-bio.zip to Claude before, remove the old **ai-bio** skill
   after you add this one.
+
+# AI Bio 1.3.4
+
+- **Your first AI Bio, straight through:** when your AI has just written it, it gives you the whole page to paste. It no
+  longer asks you to fetch your empty page first.
+- **It never says "sent" when it wasn't:** in a chat that can't send, your AI says so by giving you the page to paste.
+
+# AI Bio 1.3.3
+
+- **A whole AI Bio in the first reply:** not one short paragraph, but your bio and up to eight full documents: what you know
+  best, your services and prices, your story, your results, your talks and articles, the questions people ask. Your AI
+  searches your past chats and memories first, and reads your website where it can.
+- **Your private life stays out of it:** health, family, money, legal matters, plans you haven't announced and your clients'
+  names are left out, wherever your AI knows them from.
 
 # AI Bio 1.3.2
 
