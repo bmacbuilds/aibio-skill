@@ -35,12 +35,11 @@ It works for a person or a company.
 
 Then type `/aibio:aibio`.
 
-**ChatGPT, Gemini, Perplexity and other AI apps:** for one chat, open [AI-Bio-instructions.md](AI-Bio-instructions.md), paste it into the chat (or attach it) and say “Use this to write my AI Bio now.” To keep it, set it up once:
+**ChatGPT, Gemini, Perplexity and other AI apps:** open [AI-Bio-instructions.md](AI-Bio-instructions.md), copy it into a chat (or attach it) and say “Use this to write my AI Bio now.” To keep it:
 
-- **ChatGPT, as a GPT:** in GPTs, Create, Configure. Name it AI Bio, paste [AI-Bio-app-instructions.md](AI-Bio-app-instructions.md) into Instructions, upload [AI-Bio-instructions.md](AI-Bio-instructions.md) under Knowledge, turn on Web search, and add the starters “/aibio”, “/aibio check”, “/aibio pages” and “/aibio spread”.
-- **Gemini, as a Gem:** in Gems, New Gem. Name it AI Bio, paste [AI-Bio-app-instructions.md](AI-Bio-app-instructions.md) into Instructions and add [AI-Bio-instructions.md](AI-Bio-instructions.md) under Knowledge.
-- **Perplexity, as a Space:** create a Space named AI Bio, paste [AI-Bio-app-instructions.md](AI-Bio-app-instructions.md) into its instructions and add [AI-Bio-instructions.md](AI-Bio-instructions.md) to its files.
-- **Where your AI app takes skills** (ChatGPT’s business plans, Perplexity Computer, Gemini as it rolls out), upload [ai-bio.zip](https://github.com/bmacbuilds/aibio-skill/releases/latest/download/ai-bio.zip).
+- **ChatGPT:** make a project named AI Bio and paste [AI-Bio-app-instructions.md](AI-Bio-app-instructions.md) into its instructions, with [AI-Bio-instructions.md](AI-Bio-instructions.md) added to its files.
+- **Perplexity:** create a Space named AI Bio, paste [AI-Bio-app-instructions.md](AI-Bio-app-instructions.md) into its instructions and add [AI-Bio-instructions.md](AI-Bio-instructions.md) to its files.
+- **Where your AI app takes skills** (Gemini’s Skills, ChatGPT’s business plans), add [ai-bio.zip](https://github.com/bmacbuilds/aibio-skill/releases/latest/download/ai-bio.zip) or the text of [AI-Bio-instructions.md](AI-Bio-instructions.md).
 
 Then type `/aibio`, or say “Write my AI Bio”.
 
