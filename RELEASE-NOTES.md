@@ -1,3 +1,8 @@
+# AI Bio 1.3.2
+
+- **Your whole page, or nothing:** an update is only ever built from aibio.site/your-name.md, the one copy with every word
+  and link on it. When your AI can't open that address, it asks you to paste it instead of working from the short view.
+
 # AI Bio 1.3.1
 
 - **Paste your update in:** your AI gives you your whole page in one block. Open aibio.site/account, choose Import
