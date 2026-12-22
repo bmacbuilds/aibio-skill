@@ -111,5 +111,5 @@ The bio paragraph.
 - **Type** is Person or Company. A person gives their full name, first and last, and their **Business**. A company puts its own name on **Name**, leaves out Business and Role, and its first heading is `## Who we are`.
 - Website, Business website, URL, Role and City are optional; leave out any line you do not know. URL is the name the page lives at (aibio.site/janedoe) and only matters the first time.
 - Field limits: Name 80 characters, Business 120, Website and Business website 200, URL 120, Role 80, City 80. The page after the opening lines is at most 20,000 characters.
-- Use the five sections, and leave out a section with nothing true in it. Under Links, list each official profile as a link.
+- Use the five sections, and leave out a section with nothing true in it. Add `## What clients say` for quotes clients confirmed and `## FAQ` for the questions customers ask, when there are any. An update keeps every section the live page already has. Under Links, list each official profile as a link.
 - It is sent from the owner’s email address to publish@aibio.site. Only that address can change the page. Ten updates a day at most.

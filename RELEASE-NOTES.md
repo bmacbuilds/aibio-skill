@@ -1,3 +1,13 @@
+# AI Bio 1.3.0
+
+- **One command, `/aibio`:** the word after it picks the job: pages, spread, check, send, testimonials or faq. Anything
+  else after it is the change you want. In Claude Code its full name is `/aibio:aibio`. It replaces `/start`, which
+  never ran in Claude Code.
+- **Check it:** `/aibio check` says what this AI knows about you, compares it with your AI Bio, and offers the fix.
+- **Testimonials:** it drafts the email that asks a past client for a quote, then adds only the quotes you confirm.
+- **FAQ from your inbox:** paste your customers' emails and their questions become your FAQ, with no names.
+- **Reads your exact page:** it opens aibio.site/your-name.md first, so an update keeps every section word for word.
+
 # AI Bio 1.2.0
 
 - **Ask in your own words, say yes, and it's done:** “Add my new podcast to my AI Bio and feature it.” Your AI opens
