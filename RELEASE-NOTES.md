@@ -1,3 +1,8 @@
+# AI Bio 1.4.1
+
+- **Change a price in one sentence:** say “Botox is $15 now, not $14” and your AI changes just that. You no longer paste your
+  page to fix a price, a date or a few words.
+
 # AI Bio 1.4.0
 
 Rewritten from the ground up.
