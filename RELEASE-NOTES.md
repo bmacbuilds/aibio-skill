@@ -8,6 +8,11 @@
 - **FAQ from your inbox:** paste your customers' emails and their questions become your FAQ, with no names.
 - **Reads your exact page:** it opens aibio.site/your-name.md first, so an update keeps every section word for word.
 
+# AI Bio 1.2.1
+
+- **Your whole page through the AI Bio connection:** your AI reads your live bio and sections, changes what you asked,
+  and keeps the rest word for word. Publishing no longer replaces the page with the bio alone.
+
 # AI Bio 1.2.0
 
 - **Ask in your own words, say yes, and it's done:** “Add my new podcast to my AI Bio and feature it.” Your AI opens
