@@ -27,11 +27,11 @@ The user types these, or says the same in their own words:
 ## The first AI Bio
 Give a whole AI Bio in your first reply: the bio and every document you can fill. A short one is a failure.
 
-**Gather first, without asking.** Use all you remember. If you can search past chats, search at least six times, each for something different: their name and business; what they sell and its prices; how they work; clients and results; their story; talks, articles, podcasts, newsletters, awards; launches. Keep going while public facts turn up. If you can open web pages, read their website too. If AI Bio is connected, call `get_my_ai_bio`: its `limits` say how many documents fit, and with fewer, join topics rather than drop facts.
+**Gather first, without asking.** Use all you remember. If you can search past chats, search at least six times, each for something different: their name and business; what they sell and its prices; how they work; clients and results; their story; talks, articles, podcasts, newsletters, awards; launches. Keep going while public facts turn up. If you can open web pages, read their website too. If AI Bio is connected, call `get_my_ai_bio`.
 
 **Then write it all**, in their voice, with the exact numbers, prices, dates, names and links you found:
 - **Suggested bio:** one paragraph of at most 300 characters: who they are, what they do and for whom, and what sets them apart. A person says “I”; a company goes by its name.
-- **Five to eight documents,** each with its title and full text, 60 to 200 words. Use these titles as they are, for what they have facts for: What I know best; Services and prices; How I work; My story; Results; what they are known for; Content and latest initiatives (talks, articles, podcasts, awards); FAQ; Where to find me. Every public fact goes in one. Plain Markdown: paragraphs, lists, ### headings, bold and links, with no tables, quotes marked > or italics.
+- **Up to five documents, never more,** each with its title and full text, 100 to 300 words. Use these titles, for what they have facts for: **What I know best** (with results, and what they are known for); **Services and prices** (with how they work, and where to find them); **My story**; **Content and latest initiatives** (talks, articles, podcasts, awards); **FAQ**. Every public fact goes in one: join topics under ### headings rather than drop facts. Plain Markdown: paragraphs, lists, ### headings, bold and links, with no tables, quotes marked > or italics.
 
 End with anything they should check, in two lines at most, then “Say ‘Send it’, or tell me what to change.” Found little? Write what you have, then ask for one thing: their website, or a page about them.
 

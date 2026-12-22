@@ -1,3 +1,8 @@
+# AI Bio 1.4.2
+
+- **Your first AI Bio is up to five documents,** which is what a page holds. Nothing you have said publicly is dropped: your results,
+  how you work and where to find you now sit inside the five.
+
 # AI Bio 1.4.1
 
 - **Change a price in one sentence:** say “Botox is $15 now, not $14” and your AI changes just that. You no longer paste your

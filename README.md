@@ -6,7 +6,7 @@ AI Bio, by Ownbox: https://aibio.site
 
 ## What it does
 
-Type `/aibio`, or ask for your AI Bio in any AI app. The first reply is your whole AI Bio: the bio and up to eight full documents, written from what your AI already knows about your work: your memories, your past chats and your website. No interview and no questionnaire.
+Type `/aibio`, or ask for your AI Bio in any AI app. The first reply is your whole AI Bio: the bio and up to five full documents, written from what your AI already knows about your work: your memories, your past chats and your website. No interview and no questionnaire.
 
 The word after it picks the job, or just say it in your own words:
 
