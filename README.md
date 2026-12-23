@@ -16,7 +16,21 @@ Its instructions, in one plain text file: https://raw.githubusercontent.com/bmac
 
 **To start it in ChatGPT, Claude or any AI app that opens links,** paste this: "Start the AI Bio skill: https://github.com/bmacbuilds/aibio-skill". The app opens the instructions above and works from them in that same chat. There is nothing to import or install first.
 
-**You publish, never the skill.** In most chats, a change comes to you as one small block to copy. Paste it at https://aibio.site/account#import, see the old and the new, and publish it yourself. A price change looks like this:
+## What happens in the chat
+
+1. **The first reply is a whole AI Bio, not questions:** the bio, at most 300 characters, and up to five full documents, written from what you said and what your AI knows. If something is missing, it writes what it has, then asks for one thing.
+2. **"Send it" gives you one code block to copy,** always, unless AI BIO is connected to your app. Paste it at https://aibio.site/account#import, see the old and the new, and publish it yourself. The skill never publishes.
+3. **A change you ask for comes as the same kind of block at once,** with only that change in it.
+
+A first AI Bio, and a price change:
+
+```json
+{"ai_bio_change": "janedoe", "changes": [
+  {"do": "set", "field": "Name", "value": "Jane Doe"},
+  {"do": "set", "field": "Bio", "value": "At most 300 characters."},
+  {"do": "add", "title": "Services and prices", "words": "The whole document."}
+]}
+```
 
 ```json
 {"ai_bio_change": "janedoe", "changes": [{"do": "replace", "find": "$175", "with": "$185"}]}
