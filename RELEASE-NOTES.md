@@ -1,3 +1,10 @@
+# AI Bio 1.4.4
+
+- **Your bio always fits.** It aims at 240 characters and is counted again before you copy it. Before, some AI apps wrote one over the
+  300 a page takes, and you had to go back and ask for a shorter one.
+- **`/aibio help`** lists what you can ask for.
+- **Your name stays yours alone:** the name on your page is never mixed with your business or your title.
+
 # AI Bio 1.4.3
 
 - **A new price lands everywhere it is written.** Say “my tuning is $185 now” and your AI changes it in each place your page has it,
