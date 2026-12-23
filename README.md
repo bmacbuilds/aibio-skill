@@ -12,7 +12,7 @@ Claim your AI Bio free: https://aibio.site
 4. **Write pages that answer what my customers ask.**
 5. **Show me what AI Bio can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/aibio-skill/v1.4.4/AI-Bio-instructions.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/aibio-skill/v1.4.5/AI-Bio-instructions.md
 
 **To start it in ChatGPT, Claude or any AI app that opens links,** paste this: "Start the AI Bio skill: https://github.com/bmacbuilds/aibio-skill". The app opens the instructions above and works from them in that same chat. There is nothing to import or install first.
 

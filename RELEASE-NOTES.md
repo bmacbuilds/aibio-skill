@@ -1,3 +1,9 @@
+# AI Bio 1.4.5
+
+- **`/aibio faq` never answers for you.** It asks for your customers' messages, and puts only the questions your facts answer into the FAQ
+  you already have. It asks you the rest, and leaves them out until you answer. Before, some AI apps filled the gaps with "contact me".
+- **What you are known for is yours to say:** no claim about how good you are goes on your page unless you made it.
+
 # AI Bio 1.4.4
 
 - **Your bio always fits.** It aims at 240 characters and is counted again before you copy it. Before, some AI apps wrote one over the
